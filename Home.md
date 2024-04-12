@@ -6,6 +6,7 @@ local host: http://localhost:5173/
 ### Proyecto creado con las siguientes tecnologias:
 * Vite 5.2.8
 * React 18.2.0
+* Java ?
 
 
 ### Diagrama de flujo
