@@ -33,8 +33,10 @@
 
 ## como Profesional:
 
-### **Registrar Servicio**. Durante el registro como profesional el usuario debe de dar de alta un servicio con: un título, una descripción y seleccionar una tipología
+**Registrar Servicio**. Durante el registro como profesional el usuario debe de dar de alta un servicio con: un título, una descripción y seleccionar una tipología
 
-**Editar Servicio** (activo / suspendido). El profesional podrá desactivar y reactivar voluntariamente el servicio sin eliminarlo del listado general para adecuarse a su disponibilidad laboral. 
+**Editar estado de Servicio** (activo / suspendido). El profesional podrá desactivar y reactivar voluntariamente el servicio sin eliminarlo del listado general para adecuarse a su disponibilidad laboral. 
+
+**Editar Servicio**
 
 **Eliminar Servicio**
