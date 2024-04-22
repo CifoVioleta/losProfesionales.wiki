@@ -1,15 +1,17 @@
 # Roles
 1. **Usuario** - Navega sin necesidad de estar logueado
 2. **Empleador** - Necesita estar logueado para solicitar un servicio 
-*  Datos Personales:
+*  __Datos Personales__:
    * Nombre
-   *  Apellidos
-   *  Email
-   *  Telefono
-   *  DNI
-   *  Avatar
-   *  NickName
-* || CIF, Nombre empresa 
+   * Apellidos
+   * Email
+   * Telefono
+   * DNI
+   * Avatar
+   * NickName
+*  Datos de Empresa (si aplica):
+   * CIF
+   * Nombre empresa 
 3. **Profesional** - Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleadores
 * Nombre
 *  Apellidos
