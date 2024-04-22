@@ -19,28 +19,28 @@ __* empleadores__:
    * nombre_empresa
 
 __* profesionales__:
-    * id_profesional (clave primaria)
-    * nombre
-    * apellidos
-    * email
-    * telefono
-    * dni
-    * avatar
-    * nickname
-    * cif
-    * nombre_empresa
+   * id_profesional (clave primaria)
+   * nombre
+   * apellidos
+   * email
+   * telefono
+   * dni
+   * avatar
+   * nickname
+   * cif
+   * nombre_empresa
 
 __* servicios__:
-    + id_servicio (clave primaria)
-    + nombre_servicio
-    + servicios_ofrecidos:
-    + id_profesional (clave foránea de la tabla profesionales)
-    + id_servicio (clave foránea de la tabla servicios)
+   + id_servicio (clave primaria)
+   + nombre_servicio
+   + servicios_ofrecidos:
+   + id_profesional (clave foránea de la tabla profesionales)
+   + id_servicio (clave foránea de la tabla servicios)
 
 __* solicitudes_servicio__:
-    + id_solicitud (clave primaria)
-    + id_empleador (clave foránea de la tabla empleadores)
-    + id_servicio (clave foránea de la tabla servicios)
+   + id_solicitud (clave primaria)
+   + id_empleador (clave foránea de la tabla empleadores)
+   + id_servicio (clave foránea de la tabla servicios)
 
 ### Diagrama de flujo
 
