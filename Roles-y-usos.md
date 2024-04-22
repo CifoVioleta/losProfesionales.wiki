@@ -2,6 +2,7 @@
 1. **Usuario** - Navega sin necesidad de estar logueado
 2. **Empleador** - Necesita estar logueado para solicitar un servicio 
 * Nombre
+***  Datos Personales**:
 *  Apellidos
 *  Email
 *  Telefono
