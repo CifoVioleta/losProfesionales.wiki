@@ -4,33 +4,31 @@ Navega sin necesidad de estar logueado
 ### 2. **Empleador** - 
 Necesita estar logueado para solicitar un servicio 
 *  __Datos Personales__:
-   * Nombre
-   * Apellidos
-   * Email
-   * Telefono
-   * DNI
-   * Avatar
-   * NickName
+   * nombre
+   * apellidos
+   * email
+   * telefono
+   * dni
+   * avatar
+   * nickName
 *  __Datos de Empresa (si aplica)__:
-   * CIF
-   * Nombre empresa 
-*  __Servicios Solicitados__:
-   * Lista servicios solicitados []
+   * cif
+   * nombre_empresa 
 ### 3. **Profesional** - 
 Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleadores
 *  __Datos Personales__:
-   * Nombre
-   *  Apellidos
-   *  Email
-   *  Telefono
-   *  DNI
-   *  Avatar
-   *  NickName
+   * nombre
+   * apellidos
+   * email
+   * telefono
+   * dni
+   * avatar
+   * nickName
 *  __Datos de Empresa (si aplica)__:
-   * CIF
-   * Nombre empresa 
+   * cif
+   * nombre_empresa 
 *  __Servicios Ofrecidos__:
-   * Lista de servicios ofrecidos [ ]
+   * nombre_servicio [ ]
 
 ## UserHistories
 
