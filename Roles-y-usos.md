@@ -1,6 +1,8 @@
 ## Roles
-### 1. **Usuario** - Navega sin necesidad de estar logueado
-### 2. **Empleador** - Necesita estar logueado para solicitar un servicio 
+### 1. **Usuario** - 
+Navega sin necesidad de estar logueado
+### 2. **Empleador** - 
+Necesita estar logueado para solicitar un servicio 
 *  __Datos Personales__:
    * Nombre
    * Apellidos
@@ -14,7 +16,8 @@
    * Nombre empresa 
 *  __Servicios Solicitados__:
    * Lista servicios solicitados []
-### 3. **Profesional** - Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleadores
+### 3. **Profesional** - 
+Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleadores
 *  __Datos Personales__:
    * Nombre
    *  Apellidos
