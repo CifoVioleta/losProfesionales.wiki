@@ -1,6 +1,6 @@
-# Roles
-1. **Usuario** - Navega sin necesidad de estar logueado
-2. **Empleador** - Necesita estar logueado para solicitar un servicio 
+## Roles
+### 1. **Usuario** - Navega sin necesidad de estar logueado
+### 2. **Empleador** - Necesita estar logueado para solicitar un servicio 
 *  __Datos Personales__:
    * Nombre
    * Apellidos
@@ -14,7 +14,7 @@
    * Nombre empresa 
 *  __Servicios Solicitados__:
    * Lista servicios solicitados []
-3. **Profesional** - Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleadores
+### 3. **Profesional** - Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleadores
 *  __Datos Personales__:
    * Nombre
    *  Apellidos
@@ -29,9 +29,9 @@
 *  __Servicios Ofrecidos__:
    * Lista de servicios ofrecidos [ ]
 
-# UserHistories
+## UserHistories
 
-## como Usuario:
+### como Usuario:
 
 **Buscar servicios**. Mediante los botones que agrupan las 3 categorías iniciales (_FrontEnd_, _BackEnd_ y _DevOps_) mostrará todos los servicios listados de cada categoría para ser seleccionados individualmente y acceder a los detalles del servicio. 
 
@@ -40,7 +40,7 @@
 **Buscar Profesionales**. Mediante un botón aparecerá el listado de todos los profesionales con sus categorías de servicios. Al seleccionar un profesional se accederá a la ficha de ese profesional con el listado de todos sus servicios. 
 
 
-## como Profesional:
+### como Profesional:
 
 **Registrar Servicio**. Durante el registro como profesional el usuario debe de dar de alta un servicio con: un título, una descripción y seleccionar una tipología
 
