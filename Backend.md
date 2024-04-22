@@ -2,7 +2,7 @@
 ```mermaid
    classDiagram
     class Usuario {
-        -String nombre
+        -String nombre "NN"
         -String apellidos
         -String email
         -String telefono
