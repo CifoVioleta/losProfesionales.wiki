@@ -6,7 +6,7 @@ local host: http://localhost:5173/
 
 ### Base de datos
 
-*__empleadores__:
+__* empleadores__:
    * id_empleador (clave primaria)
    * nombre
 apellidos
