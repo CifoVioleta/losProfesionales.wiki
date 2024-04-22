@@ -2,23 +2,26 @@
 ```mermaid
    classDiagram
     class Usuario {
-        -String nombre "NN"
+        -String nombre
         -String apellidos
         -String email
         -String telefono
         -String avatar
-
     }
     
     class Profesional {
+        -String nombreEmpresa
+        -String cif
         -String[] especialidades
+        +crearServicio()
         +activarServicio()
         +suspenderServicio()
         +aceptarSolicitud()
     }
     
     class Empleador {
-        -String empresa
+        -String nombreEmpresa
+        -String cif
     }
     
     class Servicio {
