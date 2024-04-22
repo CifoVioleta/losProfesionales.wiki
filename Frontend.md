@@ -6,7 +6,7 @@ local host: http://localhost:5173/
 
 ### Base de datos
 
-__* empleadores__:
+*  __empleadores__:
    * id_empleador (clave primaria)
    * nombre
    * apellidos
@@ -18,7 +18,7 @@ __* empleadores__:
    * cif
    * nombre_empresa
 
-__* profesionales__:
+*  __profesionales__:
    * id_profesional (clave primaria)
    * nombre
    * apellidos
@@ -30,14 +30,14 @@ __* profesionales__:
    * cif
    * nombre_empresa
 
-__* servicios__:
+*  __servicios__:
    + id_servicio (clave primaria)
    + nombre_servicio
    + servicios_ofrecidos:
    + id_profesional (clave foránea de la tabla profesionales)
    + id_servicio (clave foránea de la tabla servicios)
 
-__* solicitudes_servicio__:
+*  __solicitudes_servicio__:
    + id_solicitud (clave primaria)
    + id_empleador (clave foránea de la tabla empleadores)
    + id_servicio (clave foránea de la tabla servicios)
