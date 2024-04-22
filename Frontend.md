@@ -33,7 +33,7 @@ local host: http://localhost:5173/
 *  __servicios__:
    + id_servicio (clave primaria)
    + nombre_servicio
-   + servicios_ofrecidos:
+*  __servicios_ofrecidos__:
    + id_profesional (clave foránea de la tabla profesionales)
    + id_servicio (clave foránea de la tabla servicios)
 
