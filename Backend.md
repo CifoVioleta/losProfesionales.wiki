@@ -22,6 +22,8 @@
     class Empleador {
         -String nombreEmpresa
         -String cif
+        +solicitarServicio()
+        +cancelarServicio()
     }
     
     class Servicio {
