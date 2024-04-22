@@ -9,19 +9,25 @@
    * DNI
    * Avatar
    * NickName
-*  Datos de Empresa (si aplica):
+*  __Datos de Empresa (si aplica)__:
    * CIF
    * Nombre empresa 
+*  __Servicios Solicitados__:
+   * Lista servicios solicitados []
 3. **Profesional** - Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleadores
-* Nombre
-*  Apellidos
-*  Email
-*  Telefono
-*  DNI
-*  Avatar
-*  NickName
-* || CIF, Nombre empresa 
-* Servicios [ ]
+*  __Datos Personales__:
+   * Nombre
+   *  Apellidos
+   *  Email
+   *  Telefono
+   *  DNI
+   *  Avatar
+   *  NickName
+*  __Datos de Empresa (si aplica)__:
+   * CIF
+   * Nombre empresa 
+*  __Servicios Ofrecidos__:
+   * Lista de servicios ofrecidos [ ]
 
 # UserHistories
 
