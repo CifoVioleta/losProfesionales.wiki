@@ -3,8 +3,11 @@
    classDiagram
     class Usuario {
         -String nombre
-        -String correo
-        -String contraseña
+        -String apellidos
+        -String email
+        -String telefono
+        -String avatar
+
     }
     
     class Profesional {
