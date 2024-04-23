@@ -60,6 +60,11 @@ Como profesional, quiero poder editar la información de un servicio existente.
 4. **Eliminar Servicio**.
 Como profesional, quiero poder eliminar un servicio que ya no deseo ofrecer.
 
+5. **Confirmación o rechazo de solicitud**. 
+
+6. **Finalización de servicio**. El profesional una vez terminado el servicio solicita el pago del mismo
+
+
 ### Como Empleador:
 
 1. **Editar perfil**. El usuario podrá editar en su perfil de usuario los siguientes campos:
@@ -67,14 +72,14 @@ añadir o editar teléfono,
 avatar
 nickName
 
-2. **Solicitar servicio**. 
+2. **Solicitar servicio**. El empleador localiza el servicio que quiere y envía la solicitud al profesional, que tendrá que aceptarla o rechazarla.
 
+3. **Gestionar solicitudes**. El empleador podrá cancelar la solicitud o modificar las condiciones (el calendario) y quedara otra vez pendiente de aprobación por parte del profesional
 
-3. **Gestionar solicitudes**. 
+4. **Registro de servicios**. El empleador podrá revisar la relación de los servicios finalizados con sus respectivos profesionales
+5. **Confirmación de servicio finalizado**. El empleador tendrá que dar su conformidad a la finalización del servicio.
 
-4. **Historial de solicitudes**.
-
-5. **Contactar con Profesional**. 
+6. **Contactar con Profesional**. 
 
 
 
