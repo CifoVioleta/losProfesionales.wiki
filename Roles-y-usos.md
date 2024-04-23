@@ -43,7 +43,7 @@ El usuario podrá encontrar todos los servicios listados de cada categoría para
 El usuario al registrarse ha de seleccionar el rol de Empleador o Profesional y este determinará el tipo de alta. Como Profesional estará obligado a dar de alta un primer servicio.
 
 3. **Buscar Profesionales**. 
-Mediante un botón aparecerá el listado de todos los profesionales con sus categorías de servicios. Al seleccionar un profesional se accederá a la ficha de ese profesional con el listado de todos sus servicios. 
+El usuario podrá realizar una búsqueda por profesionales y sus categorías de servicios, pudiendo acceder a sus fichas técnicas.
 
 4. **friendly design** 
 Como usuario queremos que la información sea clara, que la experiencia de navegación sea fácil e intuitiva
@@ -91,8 +91,14 @@ nickName
 1. **Buscar servicios**.
 Mediante los botones que agrupan las 3 categorías iniciales (_FrontEnd_, _BackEnd_ y _DevOps_)
 2. **Solicitar servicios**. 
-Al intentar solicitar un servicio te pedirá loguearte o crear una cuenta que sera directamente de empleador
+Al intentar solicitar un servicio te pedirá loguearte o crear una cuenta, la cual tendrá el rol de empleador
 3. **Buscar Profesionales**. 
+Mediante un botón aparecerá el listado de todos los profesionales con sus categorías de servicios. Al seleccionar un profesional se accederá a la ficha de ese profesional con el listado de todos sus servicios.
+4. **friendly design** 
+Botones con títulos descriptivos
+Estilo y tamaño de las fonts friendly
+Página con contraste de color
+añadir Alt a los elementos que lo necesiten (img, input, video, area)
 
 ### Como Empleador
 
@@ -106,7 +112,7 @@ Al intentar solicitar un servicio te pedirá loguearte o crear una cuenta que se
 Como Profesional el botón de registro le llevará a dar de alta su primer servicio.
 
 
-##Futures
+## Futures
 
 Temas de color para tipos de usuarios (usuario, empleador, profesional) 
 Buscador con filtros para servicios y profesionales.
