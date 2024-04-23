@@ -37,14 +37,16 @@ Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleado
 ### Como Usuario:
 
 1. **Buscar servicios**. 
-Mediante los botones que agrupan las 3 categorías iniciales (_FrontEnd_, _BackEnd_ y _DevOps_) mostrará todos los servicios listados de cada categoría para ser seleccionados individualmente y acceder a los detalles del servicio. 
+El usuario podrá encontrar todos los servicios listados de cada categoría para ser seleccionados individualmente y acceder a los detalles del servicio. 
 
 2. **Registrarse como**. 
-El usuario al registrarse ha de seleccionar el rol de Empleador o Profesional y este determinará el tipo de alta. Como Profesional el botón de registro le llevará a dar de alta su primer servicio.
+El usuario al registrarse ha de seleccionar el rol de Empleador o Profesional y este determinará el tipo de alta. Como Profesional estará obligado a dar de alta un primer servicio.
 
 3. **Buscar Profesionales**. 
 Mediante un botón aparecerá el listado de todos los profesionales con sus categorías de servicios. Al seleccionar un profesional se accederá a la ficha de ese profesional con el listado de todos sus servicios. 
 
+4. **friendly design** 
+Como usuario queremos que la información sea clara, que la experiencia de navegación sea fácil e intuitiva
 
 ### Como Profesional:
 
@@ -62,7 +64,9 @@ Como profesional, quiero poder eliminar un servicio que ya no deseo ofrecer.
 
 5. **Confirmación o rechazo de solicitud**. 
 
-6. **Finalización de servicio**. El profesional una vez terminado el servicio solicita el pago del mismo
+6. **Finalización de servicio**. El profesional una vez terminado el servicio solicita la conformidad del resultado al empleador.
+
+7. **Registro de trabajos**. El profesional quiere consultar todos sus servicios realizados con sus empleadores y tiempos transcurridos.
 
 
 ### Como Empleador:
@@ -77,11 +81,34 @@ nickName
 3. **Gestionar solicitudes**. El empleador podrá cancelar la solicitud o modificar las condiciones (el calendario) y quedara otra vez pendiente de aprobación por parte del profesional
 
 4. **Registro de servicios**. El empleador podrá revisar la relación de los servicios finalizados con sus respectivos profesionales
-5. **Confirmación de servicio finalizado**. El empleador tendrá que dar su conformidad a la finalización del servicio.
+5. **Confirmación de servicio finalizado**. El empleador tendrá que dar su conformidad a la finalización del servicio liberando el pago.
 
-6. **Contactar con Profesional**. 
+6. **Contactar con Profesional**. un empleador quiere tener más información de un servicio antes de solicitarlo o durante la ejecución del mismo 
+
+## User Case
+
+### Como Usuario
+1. **Buscar servicios**.
+Mediante los botones que agrupan las 3 categorías iniciales (_FrontEnd_, _BackEnd_ y _DevOps_)
+2. **Solicitar servicios**. 
+Al intentar solicitar un servicio te pedirá loguearte o crear una cuenta que sera directamente de empleador
+3. **Buscar Profesionales**. 
+
+### Como Empleador
 
 
 
+
+### Como Profesional
+
+
+2. **Registrarse como**. 
+Como Profesional el botón de registro le llevará a dar de alta su primer servicio.
+
+
+##Futures
+
+Temas de color para tipos de usuarios (usuario, empleador, profesional) 
+Buscador con filtros para servicios y profesionales.
 
 
