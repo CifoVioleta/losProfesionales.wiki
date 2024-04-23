@@ -37,44 +37,47 @@ Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleado
 ### Como Usuario:
 
 1. **Buscar servicios**. 
-El usuario podrá encontrar todos los servicios listados de cada categoría para ser seleccionados individualmente y acceder a los detalles del servicio. 
+ * El usuario podrá encontrar todos los servicios listados de cada categoría para ser seleccionados individualmente y acceder a los detalles del servicio. 
 
 2. **Registrarse como**. 
-El usuario al registrarse ha de seleccionar el rol de Empleador o Profesional y este determinará el tipo de alta. Como Profesional estará obligado a dar de alta un primer servicio.
+ * El usuario al registrarse ha de seleccionar el rol de Empleador o Profesional y este determinará el tipo de alta. Como Profesional estará obligado a dar de alta un primer servicio.
 
 3. **Buscar Profesionales**. 
-El usuario podrá realizar una búsqueda por profesionales y sus categorías de servicios, pudiendo acceder a sus fichas técnicas.
+ * El usuario podrá realizar una búsqueda por profesionales y sus categorías de servicios, pudiendo acceder a sus fichas técnicas.
 
 4. **friendly design** 
-Como usuario queremos que la información sea clara, que la experiencia de navegación sea fácil e intuitiva
+ * Como usuario queremos que la información sea clara, que la experiencia de navegación sea fácil e intuitiva
 
 ### Como Profesional:
 
 1. **Registrar Servicio**. 
-Durante el registro como profesional el usuario debe de dar de alta un servicio con: un título, una descripción y seleccionar una tipología
+ * Durante el registro como profesional el usuario debe de dar de alta un servicio con: un título, una descripción y seleccionar una tipología
 
-2. **Editar estado de Servicio** (activo / suspendido). 
-El profesional podrá desactivar y reactivar voluntariamente el servicio sin eliminarlo del listado general para adecuarse a su disponibilidad laboral. 
+2. **Editar estado de Servicio (activo / suspendido)**. 
+ * El profesional podrá desactivar y reactivar voluntariamente el servicio sin eliminarlo del listado general para adecuarse a su disponibilidad laboral. 
 
 3. **Editar Servicio**.
-Como profesional, quiero poder editar la información de un servicio existente.
+ * Como profesional, quiero poder editar la información de un servicio existente.
   
 4. **Eliminar Servicio**.
-Como profesional, quiero poder eliminar un servicio que ya no deseo ofrecer.
+ * Como profesional, quiero poder eliminar un servicio que ya no deseo ofrecer.
 
 5. **Confirmación o rechazo de solicitud**. 
 
-6. **Finalización de servicio**. El profesional una vez terminado el servicio solicita la conformidad del resultado al empleador.
+6. **Finalización de servicio**. 
+ * El profesional una vez terminado el servicio solicita la conformidad del resultado al empleador.
 
-7. **Registro de trabajos**. El profesional quiere consultar todos sus servicios realizados con sus empleadores y tiempos transcurridos.
+7. **Registro de trabajos**. 
+ * El profesional quiere consultar todos sus servicios realizados con sus empleadores y tiempos transcurridos.
 
 
 ### Como Empleador:
 
-1. **Editar perfil**. El usuario podrá editar en su perfil de usuario los siguientes campos:
-añadir o editar teléfono,
-avatar
-nickName
+1. **Editar perfil**. 
+ * El usuario podrá editar en su perfil de usuario los siguientes campos:
+  * añadir o editar teléfono,
+  * avatar
+  * nickName
 
 2. **Solicitar servicio**. El empleador localiza el servicio que quiere y envía la solicitud al profesional, que tendrá que aceptarla o rechazarla.
 
