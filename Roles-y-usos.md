@@ -36,29 +36,29 @@ Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleado
 
 ### Como Usuario:
 
-1.**Buscar servicios**. 
+1. **Buscar servicios**. 
 Mediante los botones que agrupan las 3 categorías iniciales (_FrontEnd_, _BackEnd_ y _DevOps_) mostrará todos los servicios listados de cada categoría para ser seleccionados individualmente y acceder a los detalles del servicio. 
 
-2.**Registrarse como**. 
+2. **Registrarse como**. 
 El usuario al registrarse ha de seleccionar el rol de Empleador o Profesional y este determinará el tipo de alta. Como Profesional el botón de registro le llevará a dar de alta su primer servicio.
 
-3.**Buscar Profesionales**. 
+3. **Buscar Profesionales**. 
 Mediante un botón aparecerá el listado de todos los profesionales con sus categorías de servicios. Al seleccionar un profesional se accederá a la ficha de ese profesional con el listado de todos sus servicios. 
 
 
 ### Como Profesional:
 
-1.**Registrar Servicio**. 
+1. **Registrar Servicio**. 
 Durante el registro como profesional el usuario debe de dar de alta un servicio con: un título, una descripción y seleccionar una tipología
 
-2.**Editar estado de Servicio** (activo / suspendido). 
+2. **Editar estado de Servicio** (activo / suspendido). 
 El profesional podrá desactivar y reactivar voluntariamente el servicio sin eliminarlo del listado general para adecuarse a su disponibilidad laboral. 
 
-3.**Editar Servicio**.
+3. **Editar Servicio**.
 Como profesional, quiero poder editar la información de un servicio existente.
-*Desarrollar la funcionalidad para editar la información de un servicio existente.
+   *Desarrollar la funcionalidad para editar la información de un servicio existente.
 
-4.**Eliminar Servicio**.
+4. **Eliminar Servicio**.
 Como profesional, quiero poder eliminar un servicio que ya no deseo ofrecer.
-*Implementar la funcionalidad para que el profesional pueda eliminar un servicio.
+   *Implementar la funcionalidad para que el profesional pueda eliminar un servicio.
 
