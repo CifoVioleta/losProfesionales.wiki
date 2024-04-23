@@ -8,7 +8,7 @@ Necesita estar logueado para solicitar un servicio
    * Apellidos
    * Email
    * Teléfono
-   * DNI
+   * DNI (id)
    * Avatar
    * NickName
 *  __Datos de Empresa (si aplica)__:
@@ -23,7 +23,7 @@ Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleado
    * Apellidos
    * Email
    * Teléfono
-   * DNI
+   * DNI (id)
    * Avatar
    * NickName
 *  __Datos de Empresa (si aplica)__:
@@ -59,5 +59,24 @@ Como profesional, quiero poder editar la información de un servicio existente.
   
 4. **Eliminar Servicio**.
 Como profesional, quiero poder eliminar un servicio que ya no deseo ofrecer.
-  
+
+### Como Empleador:
+
+1. **Editar perfil**. El usuario podrá editar en su perfil de usuario los siguientes campos:
+añadir o editar teléfono,
+avatar
+nickName
+
+2. **Solicitar servicio**. 
+
+
+3. **Gestionar solicitudes**. 
+
+4. **Historial de solicitudes**.
+
+5. **Contactar con Profesional**. 
+
+
+
+
 
