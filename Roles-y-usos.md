@@ -36,7 +36,9 @@ Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleado
 
 ### Como Usuario:
 
-1.**Buscar servicios**. Mediante los botones que agrupan las 3 categorías iniciales (_FrontEnd_, _BackEnd_ y _DevOps_) mostrará todos los servicios listados de cada categoría para ser seleccionados individualmente y acceder a los detalles del servicio. 
+1.**Buscar servicios**. 
+***
+Mediante los botones que agrupan las 3 categorías iniciales (_FrontEnd_, _BackEnd_ y _DevOps_) mostrará todos los servicios listados de cada categoría para ser seleccionados individualmente y acceder a los detalles del servicio. 
 
 2.**Registrarse como**. El usuario al registrarse ha de seleccionar el rol de Empleador o Profesional y este determinará el tipo de alta. Como Profesional el botón de registro le llevará a dar de alta su primer servicio.
 
