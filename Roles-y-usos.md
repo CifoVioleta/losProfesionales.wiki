@@ -56,9 +56,8 @@ El profesional podrá desactivar y reactivar voluntariamente el servicio sin eli
 
 3. **Editar Servicio**.
 Como profesional, quiero poder editar la información de un servicio existente.
-  *Desarrollar la funcionalidad para editar la información de un servicio existente.
-
+  
 4. **Eliminar Servicio**.
 Como profesional, quiero poder eliminar un servicio que ya no deseo ofrecer.
-  *Implementar la funcionalidad para que el profesional pueda eliminar un servicio.
+  
 
