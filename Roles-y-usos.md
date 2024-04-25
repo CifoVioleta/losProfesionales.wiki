@@ -48,6 +48,30 @@ Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleado
 4. **friendly design** 
  * Como usuario queremos que la información sea clara, que la experiencia de navegación sea fácil e intuitiva
 
+
+### Como Empleador:
+
+1. **Editar perfil**. 
+ * El usuario podrá editar en su perfil de usuario los siguientes campos:
+  * añadir o editar teléfono,
+  * avatar
+  * nickName
+
+2. **Solicitar servicio**. 
+ * El empleador localiza el servicio que quiere y envía la solicitud al profesional, que tendrá que aceptarla o rechazarla.
+
+3. **Gestionar solicitudes**. 
+ * El empleador podrá cancelar la solicitud o modificar las condiciones (el calendario) y quedara otra vez pendiente de aprobación por parte del profesional
+
+4. **Registro de servicios**. 
+ * El empleador podrá revisar la relación de los servicios finalizados con sus respectivos profesionales
+5. **Confirmación de servicio finalizado**. 
+ * El empleador tendrá que dar su conformidad a la finalización del servicio liberando el pago.
+
+6. **Contactar con Profesional**. 
+ * Un empleador quiere tener más información de un servicio antes de solicitarlo o durante la ejecución del mismo 
+
+
 ### Como Profesional:
 
 1. **Registrar Servicio**. 
@@ -71,48 +95,46 @@ Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleado
  * El profesional quiere consultar todos sus servicios realizados con sus empleadores y tiempos transcurridos.
 
 
-### Como Empleador:
-
-1. **Editar perfil**. 
- * El usuario podrá editar en su perfil de usuario los siguientes campos:
-  * añadir o editar teléfono,
-  * avatar
-  * nickName
-
-2. **Solicitar servicio**. El empleador localiza el servicio que quiere y envía la solicitud al profesional, que tendrá que aceptarla o rechazarla.
-
-3. **Gestionar solicitudes**. El empleador podrá cancelar la solicitud o modificar las condiciones (el calendario) y quedara otra vez pendiente de aprobación por parte del profesional
-
-4. **Registro de servicios**. El empleador podrá revisar la relación de los servicios finalizados con sus respectivos profesionales
-5. **Confirmación de servicio finalizado**. El empleador tendrá que dar su conformidad a la finalización del servicio liberando el pago.
-
-6. **Contactar con Profesional**. un empleador quiere tener más información de un servicio antes de solicitarlo o durante la ejecución del mismo 
-
 ## User Case
 
 ### Como Usuario
 1. **Buscar servicios**.
-Mediante los botones que agrupan las 3 categorías iniciales (_FrontEnd_, _BackEnd_ y _DevOps_)
-2. **Solicitar servicios**. 
-Al intentar solicitar un servicio te pedirá loguearte o crear una cuenta, la cual tendrá el rol de empleador
-3. **Buscar Profesionales**. 
-Mediante un botón aparecerá el listado de todos los profesionales con sus categorías de servicios. Al seleccionar un profesional se accederá a la ficha de ese profesional con el listado de todos sus servicios.
+ * Mediante los botones que agrupan las 3 categorías iniciales (_FrontEnd_, _BackEnd_ y _DevOps_)
+2. **Solicitar servicios**.
+ * Al intentar solicitar un servicio te pedirá loguearte o crear una cuenta, la cual tendrá el rol de empleador
+3. **Buscar Profesionales**.
+ * Mediante un botón aparecerá el listado de todos los profesionales con sus categorías de servicios. Al seleccionar un profesional se accederá a la ficha de ese profesional con el listado de todos sus servicios.
 4. **friendly design** 
-Botones con títulos descriptivos
-Estilo y tamaño de las fonts friendly
-Página con contraste de color
-añadir Alt a los elementos que lo necesiten (img, input, video, area)
+ * Botones con títulos descriptivos
+ * Estilo y tamaño de las fonts friendly
+ * Página con contraste de color
+ * añadir Alt a los elementos que lo necesiten (img, input, video, area)
 
 ### Como Empleador
 
+1. **Editar perfil**. 
 
+2. **Solicitar servicio**. 
+
+3. **Gestionar solicitudes**.
+
+4. **Registro de servicios**.
+
+5. **Confirmación de servicio finalizado**.
+
+6. **Contactar con Profesional**.
 
 
 ### Como Profesional
 
-
-2. **Registrarse como**. 
-Como Profesional el botón de registro le llevará a dar de alta su primer servicio.
+1. **Registrar Servicio**.  
+Como Profesional el botón de registrarse le llevará a dar de alta su primer servicio. Una vez dado de alta como profesional le aparecerá un apartado donde podrá dar de alta nuevos servicios.
+2. **Editar estado de Servicio (activo / suspendido)**. 
+En el lateral de cada servicio aparecerá un botón para activar o desactivar un servicio
+4. **Eliminar Servicio**.
+5. **Confirmación o rechazo de solicitud**. 
+6. **Finalización de servicio**. 
+7. **Registro de trabajos**. 
 
 
 ## Futures
