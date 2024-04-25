@@ -235,6 +235,19 @@ Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleado
 
 #### Finalización de servicio
   - **Actores:** Profesional, Empleador
+ - **Descripción:** El profesional solicita la conformidad del empleador sobre la finalización del servicio.
+  - **Curso normal:**
+    1. El profesional finaliza el servicio.
+    2. El profesional solicita la conformidad del empleador.
+  - **Curso alternativo:** Ninguno
+
+#### Registro de trabajos
+  - **Actores:** Profesional
+  - **Descripción:** El profesional consulta todos sus servicios realizados con sus empleadores y tiempos transcurridos.
+  - **Curso normal:**
+    1. El profesional accede al registro de trabajos.
+    2. El profesional revisa la lista de servicios realizados.
+  - **Curso alternativo:** Ninguno
 
 
 ## Futures
