@@ -255,4 +255,17 @@ Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleado
 Temas de color para tipos de usuarios (usuario, empleador, profesional) 
 Buscador con filtros para servicios y profesionales.
 
+### Home
+### Sección de contacto:
+- **Formulario de contacto:** Incluye un formulario de contacto para que los usuarios puedan enviar consultas o comentarios.
+- **Información de contacto:** Proporciona información de contacto, como dirección de correo electrónico o número de teléfono.
+
+### Sección de preguntas frecuentes (FAQ):
+- **Respuestas a preguntas comunes:** Responde a preguntas frecuentes que los usuarios puedan tener sobre cómo funciona tu plataforma, cómo registrarse, cómo buscar servicios, etc.
+
+### Sección de blog: (Futures)
+- **Artículos relacionados:** Si es relevante para tu negocio, considera incluir una sección de blog donde puedas publicar artículos relacionados con el trabajo freelance, consejos para empleadores y profesionales, noticias del sector, etc.
+
+
+
 
