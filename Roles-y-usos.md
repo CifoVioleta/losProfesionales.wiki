@@ -46,7 +46,7 @@ Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleado
  * El usuario podrá realizar una búsqueda por profesionales y sus categorías de servicios, pudiendo acceder a sus fichas técnicas.
 
 4. **friendly design** 
- * Como usuario queremos que la información sea clara, que la experiencia de navegación sea fácil e intuitiva
+ * Como usuario queremos que la información sea clara, que la experiencia de navegación sea fácil e intuitiva y saber pare que sirve la aplicación.
 
 
 ### Como Empleador:
@@ -87,9 +87,10 @@ Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleado
  * Como profesional, quiero poder eliminar un servicio que ya no deseo ofrecer.
 
 5. **Confirmación o rechazo de solicitud**. 
+ * Como profesional podre confirmar o rechazar una solicitud de un empleador.En caso de rechazo informar al empleador los motivos por los cuales se ha rechazado el servicio.
 
 6. **Finalización de servicio**. 
- * El profesional una vez terminado el servicio solicita la conformidad del resultado al empleador.
+ * El profesional una vez terminado el servicio solicita la conformidad del resultado al empleador 
 
 7. **Registro de trabajos**. 
  * El profesional quiere consultar todos sus servicios realizados con sus empleadores y tiempos transcurridos.
@@ -97,44 +98,143 @@ Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleado
 
 ## User Case
 
-### Como Usuario
-1. **Buscar servicios**.
- * Mediante los botones que agrupan las 3 categorías iniciales (_FrontEnd_, _BackEnd_ y _DevOps_)
-2. **Solicitar servicios**.
- * Al intentar solicitar un servicio te pedirá loguearte o crear una cuenta, la cual tendrá el rol de empleador
-3. **Buscar Profesionales**.
- * Mediante un botón aparecerá el listado de todos los profesionales con sus categorías de servicios. Al seleccionar un profesional se accederá a la ficha de ese profesional con el listado de todos sus servicios.
-4. **friendly design** 
- * Botones con títulos descriptivos
- * Estilo y tamaño de las fonts friendly
- * Página con contraste de color
- * añadir Alt a los elementos que lo necesiten (img, input, video, area)
+### Como Usuario:
 
-### Como Empleador
+#### Buscar servicios
+  - **Actores:** Usuario
+  - **Descripción:** El usuario busca servicios por categoría y accede a los detalles del servicio seleccionado.
+  - **Curso normal:**
+    1. El usuario selecciona una categoría de servicio.
+    2. El sistema muestra una lista de servicios en la categoría seleccionada.
+    3. El usuario selecciona un servicio para ver los detalles.
+  - **Curso alternativo:** Ninguno
 
-1. **Editar perfil**. 
+#### Registrarse como
+  - **Actores:** Usuario
+  - **Descripción:** El usuario se registra como Empleador o Profesional.
+  - **Curso normal:**
+    1. El usuario selecciona el tipo de registro (Empleador o Profesional).
+    2. El sistema solicita la información necesaria según el tipo de registro seleccionado.
+    3. El usuario proporciona la información requerida.
+    4. El sistema registra al usuario.
+  - **Curso alternativo:** Ninguno
 
-2. **Solicitar servicio**. 
+#### Buscar Profesionales
+  - **Actores:** Usuario
+  - **Descripción:** El usuario busca profesionales y accede a sus fichas técnicas.
+  - **Curso normal:**
+    1. El usuario realiza una búsqueda de profesionales.
+    2. El sistema muestra una lista de profesionales según los criterios de búsqueda.
+    3. El usuario selecciona un profesional para ver su ficha técnica.
+  - **Curso alternativo:** Ninguno
 
-3. **Gestionar solicitudes**.
+#### Friendly Design
+  - **Actores:** Usuario
+  - **Descripción:** El usuario espera que la aplicación tenga un diseño amigable, una navegación fácil e intuitiva, y una clara presentación de la información.
+  - **Curso normal:** Ninguno
+  - **Curso alternativo:** Ninguno
 
-4. **Registro de servicios**.
+### Como Empleador:
 
-5. **Confirmación de servicio finalizado**.
+#### Editar perfil
+  - **Actores:** Empleador
+  - **Descripción:** El empleador edita su perfil de usuario.
+  - **Curso normal:**
+    1. El empleador accede a la página de edición de perfil.
+    2. El empleador edita los campos deseados (teléfono, avatar, nickName).
+    3. El empleador guarda los cambios.
+  - **Curso alternativo:** Ninguno
 
-6. **Contactar con Profesional**.
+#### Solicitar servicio
+  - **Actores:** Empleador, Profesional
+  - **Descripción:** El empleador solicita un servicio a un profesional.
+  - **Curso normal:**
+    1. El empleador busca y selecciona un servicio.
+    2. El empleador envía una solicitud al profesional.
+    3. El profesional recibe la solicitud y la acepta o la rechaza.
+  - **Curso alternativo:**
+    - Si el profesional rechaza la solicitud, se notifica al empleador.
 
+#### Gestionar solicitudes
+  - **Actores:** Empleador, Profesional
+  - **Descripción:** El empleador gestiona las solicitudes de servicio enviadas a los profesionales.
+  - **Curso normal:**
+    1. El empleador accede a la lista de solicitudes pendientes.
+    2. El empleador cancela una solicitud o modifica las condiciones.
+    3. La solicitud queda pendiente de aprobación por parte del profesional.
+  - **Curso alternativo:** Ninguno
 
-### Como Profesional
+#### Registro de servicios
+  - **Actores:** Empleador
+  - **Descripción:** El empleador revisa la lista de servicios finalizados con sus respectivos profesionales.
+  - **Curso normal:**
+    1. El empleador accede al registro de servicios.
+    2. El empleador revisa la lista de servicios finalizados.
+  - **Curso alternativo:** Ninguno
 
-1. **Registrar Servicio**.  
-Como Profesional el botón de registrarse le llevará a dar de alta su primer servicio. Una vez dado de alta como profesional le aparecerá un apartado donde podrá dar de alta nuevos servicios.
-2. **Editar estado de Servicio (activo / suspendido)**. 
-En el lateral de cada servicio aparecerá un botón para activar o desactivar un servicio
-4. **Eliminar Servicio**.
-5. **Confirmación o rechazo de solicitud**. 
-6. **Finalización de servicio**. 
-7. **Registro de trabajos**. 
+#### Confirmación de servicio finalizado
+  - **Actores:** Empleador, Profesional
+  - **Descripción:** El empleador confirma la finalización del servicio, liberando el pago.
+  - **Curso normal:**
+    1. El empleador recibe la confirmación del profesional sobre la finalización del servicio.
+    2. El empleador confirma la finalización del servicio, liberando el pago.
+  - **Curso alternativo:** Ninguno
+
+#### Contactar con Profesional
+  - **Actores:** Empleador, Profesional
+  - **Descripción:** El empleador desea tener más información sobre un servicio o durante su ejecución.
+  - **Curso normal:**
+    1. El empleador accede a la ficha técnica de un profesional.
+    2. El empleador contacta al profesional para obtener más información.
+  - **Curso alternativo:** Ninguno
+
+### Como Profesional:
+
+#### Registrar Servicio
+  - **Actores:** Profesional
+  - **Descripción:** El profesional da de alta un servicio con título, descripción y tipología.
+  - **Curso normal:**
+    1. El profesional accede a la página de registro de servicio.
+    2. El profesional ingresa los datos del servicio (título, descripción, tipología).
+    3. El profesional guarda el servicio.
+  - **Curso alternativo:** Ninguno
+
+#### Editar estado de Servicio (activo / suspendido)
+  - **Actores:** Profesional
+  - **Descripción:** El profesional activa o desactiva un servicio según su disponibilidad laboral.
+  - **Curso normal:**
+    1. El profesional accede a la lista de servicios.
+    2. El profesional selecciona un servicio y lo activa o desactiva.
+  - **Curso alternativo:** Ninguno
+
+#### Editar Servicio
+  - **Actores:** Profesional
+  - **Descripción:** El profesional edita la información de un servicio existente.
+  - **Curso normal:**
+    1. El profesional accede a la página de edición de servicio.
+    2. El profesional edita los datos del servicio.
+    3. El profesional guarda los cambios.
+  - **Curso alternativo:** Ninguno
+
+#### Eliminar Servicio
+  - **Actores:** Profesional
+  - **Descripción:** El profesional elimina un servicio que ya no desea ofrecer.
+  - **Curso normal:**
+    1. El profesional accede a la lista de servicios.
+    2. El profesional selecciona un servicio y lo elimina.
+  - **Curso alternativo:** Ninguno
+
+#### Confirmación o rechazo de solicitud
+  - **Actores:** Profesional, Empleador
+  - **Descripción:** El profesional confirma o rechaza una solicitud de servicio.
+  - **Curso normal:**
+    1. El profesional recibe una solicitud de servicio.
+    2. El profesional acepta o rechaza la solicitud.
+  - **Curso alternativo:**
+    - Si el profesional rechaza la solicitud, se notifica al empleador.
+
+#### Finalización de servicio
+  - **Actores:** Profesional, Empleador
 
 
 ## Futures
