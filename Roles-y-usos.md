@@ -178,7 +178,7 @@ Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleado
   - **Curso normal:**
     1. El empleador recibe la confirmación del profesional sobre la finalización del servicio.
     2. El empleador confirma la finalización del servicio, liberando el pago.
-  - **Curso alternativo:** Ninguno
+  - **Curso alternativo:** En caso de rechazar la finalización de servicio se envía el motivo de disconformidad y cambiara el estado a en curso
 
 #### Contactar con Profesional
   - **Actores:** Empleador, Profesional
@@ -310,4 +310,8 @@ Buscador con filtros para servicios y profesionales.
 - **Listado de solicitudes**:
 la solicitud del servicio una vez aceptada podrá ser anulada con un coste x del dinero retenido
 
+## Solicitudes pendiente de aprobación (como profesional)
+- **Listado de solicitudes**: 
+a seleccionar otros aparecerá un modal donde se podrá exponer con mas detalle el porque se rechaza la solicitud.
 
+## Carrito
