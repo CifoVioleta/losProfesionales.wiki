@@ -306,6 +306,8 @@ Buscador con filtros para servicios y profesionales.
 ### Sección de blog: (Futures)
 - **Artículos relacionados:** Si es relevante para tu negocio, considera incluir una sección de blog donde puedas publicar artículos relacionados con el trabajo freelance, consejos para empleadores y profesionales, noticias del sector, etc.
 
-
+## Estado de solicitudes (como empleador)
+- **Listado de solicitudes**:
+la solicitud del servicio una vez aceptada podrá ser anulada con un coste x del dinero retenido
 
 
