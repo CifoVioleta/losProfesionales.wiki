@@ -280,9 +280,25 @@ Buscador con filtros para servicios y profesionales.
 
 - **Crea equipos ágiles y eficientes:** Encuentra profesionales complementarios para formar equipos ágiles y eficientes, listos para llevar tus proyectos al siguiente nivel.
 
+### Sistema de valoración de servicios:
+ - **terminar de definir con el cliente**
+
+### Búsqueda de servicios:
+- **Lista de servicios destacados:** Muestra una lista de servicios destacados en cada categoría.
+- **Botón de búsqueda:** Incluye un botón de búsqueda para que los usuarios puedan buscar servicios específicos y realizar filtrados por valoración, destacados, fechas y profesional.
+
+### Sección de presentación de servicios:
+- **División por categorías:** Divide la página en secciones para cada categoría de servicio (DevOps, Frontend, Backend).
+- **Se paginaran los servicios**
+- **Contactar con el profesional** en cada servicio habrá la posibilidad (como empleador) de contactar con el profesional que ofrece ese servicio.
+
 ### Sección de contacto:
 - **Formulario de contacto:** Incluye un formulario de contacto para que los usuarios puedan enviar consultas o comentarios.
 - **Información de contacto:** Proporciona información de contacto, como dirección de correo electrónico o número de teléfono.
+
+### Sección de testimonios:
+- **Testimonios de clientes:** Muestra testimonios de clientes satisfechos que han utilizado los servicios de tu plataforma.
+- **Fotos y nombres:** Incluye fotos y nombres de los clientes para dar autenticidad a los testimonios.
 
 ### Sección de preguntas frecuentes (FAQ):
 - **Respuestas a preguntas comunes:** Responde a preguntas frecuentes que los usuarios puedan tener sobre cómo funciona tu plataforma, cómo registrarse, cómo buscar servicios, etc.
