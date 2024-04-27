@@ -45,3 +45,56 @@ local host: http://localhost:5173/
 ### Diagrama de flujo
 
 ![Diagramas técnicos - Diagrama de flujo](https://github.com/CifoVioleta/losProfesionales/assets/166707469/97bc91b4-cf7b-46bf-ba8d-7fd14333e1e9)
+
+### UML Forntend
+
+@startuml
+
+class Usuario {
+    - nombre: string
+    - apellidos: string
+    - email: string
+    - telefono: string
+    - dni: string
+    - avatar: string
+    - nickname: string
+}
+
+class Empleador {
+    - nombre: string
+    - apellidos: string
+    - email: string
+    - telefono: string
+    - dni: string
+    - avatar: string
+    - nickname: string
+}
+
+class Profesional {
+    - nombre: string
+    - apellidos: string
+    - email: string
+    - telefono: string
+    - dni: string
+    - avatar: string
+    - nickname: string
+    - cif: string
+    - nombreEmpresa: string
+    - servicios: Servicio[]
+}
+
+class Servicio {
+    - titulo: string
+    - descripcion: string
+    - tipologia: string
+    + constructor(titulo: string, descripcion: string, tipologia: string)
+    + editar(titulo: string, descripcion: string, tipologia: string)
+}
+
+Usuario "1" --> "0..1" Empleador : es un
+Usuario "1" --> "0..1" Profesional : es un
+
+Profesional "1" --> "0..*" Servicio : tiene
+Empleador "1" --> "0..*" Servicio : ha solicitado
+
+@enduml
