@@ -46,9 +46,11 @@ local host: http://localhost:5173/
 
 ![Diagramas técnicos - Diagrama de flujo](https://github.com/CifoVioleta/losProfesionales/assets/166707469/97bc91b4-cf7b-46bf-ba8d-7fd14333e1e9)
 
-### UML Forntend
+### Diagrama de Clases
 
-@startuml
+
+```mermaid
+   classDiagram
 
 class Usuario {
     - nombre: string
@@ -97,4 +99,6 @@ Usuario "1" --> "0..1" Profesional : es un
 Profesional "1" --> "0..*" Servicio : tiene
 Empleador "1" --> "0..*" Servicio : ha solicitado
 
-@enduml
+
+```
+
