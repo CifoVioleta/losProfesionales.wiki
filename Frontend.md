@@ -104,35 +104,29 @@ Empleador "1" --> "0..*" Servicio : ha solicitado
 ## Diagrama de casos de uso
 
 ```mermaid
-
-
-left to right direction
-skinparam packageStyle rectangle
-
-actor Usuario
-actor Empleador
-actor Profesional
-
-rectangle "Frontend" {
-    Usuario --> (Buscar Servicios)
-    Usuario --> (Registrarse)
-    Usuario --> (Buscar Profesionales)
-
-    Empleador --> (Editar Perfil)
-    Empleador --> (Solicitar Servicio)
-    Empleador --> (Gestionar Solicitudes)
-    Empleador --> (Registro de Servicios)
-    Empleador --> (Confirmar Servicio Finalizado)
-    Empleador --> (Contactar con Profesional)
-
-    Profesional --> (Registrar Servicio)
-    Profesional --> (Editar Estado de Servicio)
-    Profesional --> (Editar Servicio)
-    Profesional --> (Eliminar Servicio)
-    Profesional --> (Confirmar o Rechazar Solicitud)
-    Profesional --> (Finalización de Servicio)
-    Profesional --> (Registro de Trabajos)
-}
+journey
+    title Interacción entre Usuarios, Empleadores y Profesionales
+    section Como Usuario
+      Buscar Servicios: 1: User, Employer
+      Registrarse: 1: User
+      Buscar Profesionales: 1: User, Employer
+      
+    section Como Empleador
+      Editar Perfil: 5: Employer
+      Solicitar Servicio: 3: Employer
+      Gestionar Solicitudes: 1: Employer
+      Registro de Servicios: 5: Employer
+      Confirmar Servicio Finalizado: 5: Employer
+      Contactar con Profesional: 5: Employer
+      
+    section Como Profesional
+      Registrar Servicio: 5: Professional
+      Editar Estado de Servicio: 3: Professional
+      Editar Servicio: 1: Professional
+      Eliminar Servicio: 5: Professional
+      Confirmar o Rechazar Solicitud: 5: Professional
+      Finalización de Servicio: 5: Professional
+      Registro de Trabajos: 5: Professional
 
 
 ```
