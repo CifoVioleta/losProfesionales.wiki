@@ -107,17 +107,17 @@ Empleador "1" --> "0..*" Servicio : ha solicitado
 journey
     title Interacción entre Usuarios, Empleadores y Profesionales
     section Como Usuario
-      Buscar Servicios: 1: User, Employer
-      Registrarse: 1: User
-      Buscar Profesionales: 1: User, Employer
+      Buscar Servicios: 3: User, Employer
+      Registrarse: 5: User, Employer, Professional
+      Buscar Profesionales: 3: User, Employer
       
     section Como Empleador
-      Editar Perfil: 5: Employer
+      Editar Perfil: 5: Employer, Professional
       Solicitar Servicio: 3: Employer
       Gestionar Solicitudes: 1: Employer
       Registro de Servicios: 5: Employer
       Confirmar Servicio Finalizado: 5: Employer
-      Contactar con Profesional: 5: Employer
+      Contactar con Profesional: 5: Employer, User
       
     section Como Profesional
       Registrar Servicio: 5: Professional
@@ -131,15 +131,3 @@ journey
 
 ```
 
-```mermaid
-journey
-    title My working day
-    section Go to work
-      Make tea: 5: Me
-      Go upstairs: 3: Me
-      Do work: 1: Me, Cat
-    section Go home
-      Go downstairs: 5: Me
-      Sit down: 5: Me
-
-```
