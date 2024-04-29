@@ -101,4 +101,38 @@ Empleador "1" --> "0..*" Servicio : ha solicitado
 
 
 ```
+## Diagrama de casos de uso
+
+```mermaid
+   classDiagram
+
+left to right direction
+skinparam packageStyle rectangle
+
+actor Usuario
+actor Empleador
+actor Profesional
+
+rectangle "Frontend" {
+    Usuario --> (Buscar Servicios)
+    Usuario --> (Registrarse)
+    Usuario --> (Buscar Profesionales)
+
+    Empleador --> (Editar Perfil)
+    Empleador --> (Solicitar Servicio)
+    Empleador --> (Gestionar Solicitudes)
+    Empleador --> (Registro de Servicios)
+    Empleador --> (Confirmar Servicio Finalizado)
+    Empleador --> (Contactar con Profesional)
+
+    Profesional --> (Registrar Servicio)
+    Profesional --> (Editar Estado de Servicio)
+    Profesional --> (Editar Servicio)
+    Profesional --> (Eliminar Servicio)
+    Profesional --> (Confirmar o Rechazar Solicitud)
+    Profesional --> (Finalización de Servicio)
+    Profesional --> (Registro de Trabajos)
+}
+
+```
 
