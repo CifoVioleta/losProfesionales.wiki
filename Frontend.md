@@ -127,7 +127,16 @@ journey
       Confirmar o Rechazar Solicitud: 5: Professional
       Finalización de Servicio: 5: Professional
       Registro de Trabajos: 5: Professional
-
-
 ```
+```mermaid
+sequenceDiagram
 
+    participant Usuario as User
+    participant Empleador as Employer
+    participant Profesional as Professional
+
+    User->>Empleador: Solicitar Servicio
+    Empleador->>Professional: Confirmar Servicio
+    Professional->>Empleador: Servicio Confirmado
+    Empleador->>User: Servicio Confirmado
+```
