@@ -130,6 +130,9 @@ journey
 ```
 ## Diagrama de Secuencia
 
+![Diagramas técnicos - Marco 1 diagrama de flujo de lavanderi](https://github.com/CifoVioleta/losProfesionales/assets/166707469/ba115b44-25ca-44b6-9d7c-5efcfb3b6639)
+
+
 ```mermaid
 sequenceDiagram
  
