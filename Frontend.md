@@ -128,15 +128,17 @@ journey
       Finalización de Servicio: 5: Professional
       Registro de Trabajos: 5: Professional
 ```
+## Diagrama de Secuencia
+
 ```mermaid
 sequenceDiagram
-
-    participant Usuario as User
-    participant Empleador as Employer
-    participant Profesional as Professional
-
-    User->>Empleador: Solicitar Servicio
-    Empleador->>Professional: Confirmar Servicio
-    Professional->>Empleador: Servicio Confirmado
-    Empleador->>User: Servicio Confirmado
+ 
+    User->>Servicios: Solicitar Servicio
+    Servicios-->>User: Darse de alta
+    User->>Servicios: Solicitar consulta Servicio
+    Empleador->>Professional: Solicitar confirmación Servicio
+    Professional-->>Empleador: Servicio Confirmado
+    Professional->>Servicios: Dar de alta servicios
+    Professional->>Servicios: Editar servicios
+    
 ```
