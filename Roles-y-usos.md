@@ -214,7 +214,7 @@ Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleado
     1. El profesional accede a la página de edición de servicio.
     2. El profesional edita los datos del servicio.
     3. El profesional guarda los cambios.
-  - **Curso alternativo:** Ninguno
+  - **Curso alternativo:** En caso de que el servicio este contratado, este no se podrá editar ni eliminar pero si desactivarlo.
 
 #### Eliminar Servicio
   - **Actores:** Profesional
