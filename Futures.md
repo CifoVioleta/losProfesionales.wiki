@@ -26,6 +26,8 @@ Buscador con filtros para servicios y profesionales.
 
 - **Crea equipos ágiles y eficientes:** Encuentra profesionales complementarios para formar equipos ágiles y eficientes, listos para llevar tus proyectos al siguiente nivel.
 
+### Normas de uso y comportamiento de la plataforma y sus servicios
+
 ### Sistema de valoración de servicios:
  - **terminar de definir con el cliente**
 
