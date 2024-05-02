@@ -32,6 +32,10 @@ Necesita estar loguedao para ofrecer servicios y recibir solicitudes de Empleado
 *  __Servicios Ofrecidos__:
    * Lista de servicios ofrecidos [ ]
 
+## Diagrama de Secuencia
+
+![Diagramas técnicos - Marco 1 diagrama de flujo de lavanderi](https://github.com/CifoVioleta/losProfesionales/assets/166707469/ba115b44-25ca-44b6-9d7c-5efcfb3b6639)
+
 ## User Stories
 
 ### Como Usuario:
