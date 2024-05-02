@@ -128,20 +128,4 @@ journey
       Finalización de Servicio: 5: Professional
       Registro de Trabajos: 5: Professional
 ```
-## Diagrama de Secuencia
 
-![Diagramas técnicos - Marco 1 diagrama de flujo de lavanderi](https://github.com/CifoVioleta/losProfesionales/assets/166707469/ba115b44-25ca-44b6-9d7c-5efcfb3b6639)
-
-
-```mermaid
-sequenceDiagram
- 
-    User->>Servicios: Solicitar Servicio
-    Servicios-->>User: Darse de alta
-    User->>Servicios: Solicitar consulta Servicio
-    Empleador->>Professional: Solicitar confirmación Servicio
-    Professional-->>Empleador: Servicio Confirmado
-    Professional->>Servicios: Dar de alta servicios
-    Professional->>Servicios: Editar servicios
-    
-```
