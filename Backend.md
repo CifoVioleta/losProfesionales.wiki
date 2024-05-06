@@ -1,47 +1,62 @@
 # classDiagram
 ```mermaid
    classDiagram
-    class Usuario {
-        -String nombre
-        -String apellidos
+    class User {
+        -String name
         -String email
-        -String telefono
-        -String avatar
+        -String password
+        +register()
+        +login()
     }
     
-    class Profesional {
-        -String nombreEmpresa
+    class Professional {
+        -String dniNif
+        -String companyName?
+        -Competence[] competences
+        +CRUDprofessional()
+        +switchCompetenceState()
+        +acceptProjectRequest()
+        +finishedProjectRequest()
+
+    }
+    
+    class Employer {
+        -String dniNif
+        -String companyName
         -String cif
-        -String[] especialidades
-        +crearServicio()
-        +activarServicio()
-        +suspenderServicio()
-        +aceptarSolicitud()
+        +CRUDemployer()
+        +projectRequest()
+        +acceptFinishedProjectRequest()
     }
     
-    class Empleador {
-        -String nombreEmpresa
-        -String cif
-        +solicitarServicio()
-        +cancelarServicio()
+    class Competence {
+        -String typeOfCompetence
+        -Professional professional
+        -String competenceState
+        +CRUDcompetence()
+
     }
     
-    class Servicio {
-        -String tipo
-        -Profesional profesional
+    class Project {
+        -Competence[] competences
+        -Employer employer
+        -Professional professional
+        -String projectState
+        -ObjectLiteral[] projectDates 
+        +CRUDproject() 
+
+
     }
     
-    class Solicitud {
-        -Servicio servicio
-        -Empleador empleador
-        -Profesional profesional
-        -String estado
-    }
-    
-    Usuario <|-- Profesional
-    Usuario <|-- Empleador
-    Profesional <-- Servicio
-    Empleador <-- Solicitud
-    Profesional --> Solicitud : aceptarSolicitud()
+    User <|-- Professional
+    User <|-- Employer
+    Professional <-- Competence
+    Employer <-- Project
+    Professional <-- Project
+    Professional --> Project: acceptProjectRequest()
+    Professional --> Project: finishedProjectRequest()
+    Professional --> Competence: switchCompetenceState()
+    Employer --> Project: projectRequest()
+    Employer --> Project: acceptFinishedProjectRequest()
 
 ```
