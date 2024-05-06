@@ -130,7 +130,7 @@ journey
 ```
 
 ```mermaid
-my-react-project/
+
 ├── src/
 │   ├── assets/
 │   │   ├── Style/
