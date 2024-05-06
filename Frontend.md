@@ -154,11 +154,28 @@ my-react-project/
 │   │   ├── Header/
 │   │   ├── Main/
 │   │   └── Footer/
+│   │
+│   ├── Pages/
+│   │   ├── Home/
+│   │   ├── Empleador/
+│   │   └── Profesional/
+│   │    
 │   │       
-│   └── Pages/
-│       ├── Home/
-│       ├── Empleador/
-│       └── Profesional/
+│   └── Middleware/
+│       ├── Auth/
+│       │   ├── UserRegistration/
+│       │   ├── UserLogin/
+│       │   └── PasswordReset/
+│       │
+│       ├── Services/
+│       │   ├── ServiceCreation/
+│       │   ├── ServiceList/
+│       │   ├── ServiceUpdate/
+│       │   └── ServiceDelete/
+│       │
+│       └── UserProfile/
+│           ├── ProfileUpdate/
+│           └── ProfileDetails/
 │        
 ├── public/
 ├── tests/
