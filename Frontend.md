@@ -129,3 +129,40 @@ journey
       Registro de Trabajos: 5: Professional
 ```
 
+```mermaid
+my-react-project/
+├── src/
+│   ├── assets/
+│   │   ├── Style/
+│   │   └── Image/ 
+│   │   
+│   ├── Components/
+│   │   ├── Header/
+│   │   │   ├── Nav/
+│   │   │   ├── Search/
+│   │   │   ├── Nav/
+│   │   │   └── Register/
+│   │   │   
+│   │   ├── Main/
+│   │   │   ├── ViuHome/
+│   │   │   ├── ViuEmploy/
+│   │   │   └── ViuProfesional/
+│   │   │
+│   │   └── Footer/
+│   │   
+│   ├── Layouts/
+│   │   ├── Header/
+│   │   ├── Main/
+│   │   └── Footer/
+│   │       
+│   └── Pages/
+│       ├── Home/
+│       ├── Empleador/
+│       └── Profesional/
+│        
+├── public/
+├── tests/
+├── README.md
+├── package.json
+└── ...
+```
