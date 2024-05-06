@@ -140,7 +140,6 @@ my-react-project/
 │   │   ├── Header/
 │   │   │   ├── Nav/
 │   │   │   ├── Search/
-│   │   │   ├── Nav/
 │   │   │   └── Register/
 │   │   │   
 │   │   ├── Main/
