@@ -139,11 +139,18 @@ journey
 │   ├── Components/
 │   │   ├── Header/
 │   │   │   ├── Nav/
-│   │   │   ├── Search/
-│   │   │   └── Register/
-│   │   │   
+│   │   │   ├── Search/(Future)
+│   │   │   └── Register/  
+│   │   │      ├── SingIn/
+│   │   │      ├── LogIn/
+│   │   │      └── Recover/
+│   │   │
 │   │   ├── Main/
-│   │   │   ├── ViuHome/
+│   │   │   └── ViuHome/
+│   │   │   │   ├── Slider/
+│   │   │   │   └── Testimonies/
+│   │   │   │
+│   │   │   │
 │   │   │   ├── ViuEmploy/
 │   │   │   └── ViuProfesional/
 │   │   │
