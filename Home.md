@@ -1,3 +1,7 @@
+## Mockup
+
+![Untitled](https://github.com/CifoVioleta/losProfesionales/assets/166707469/56c73c12-f841-4b0b-8de1-05b3f0b4e251)
+
 ## Página de Inicio
 
 ### Encabezado:
