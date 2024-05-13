@@ -1,6 +1,6 @@
 ## Mockup
 
-![Untitled](https://github.com/CifoVioleta/losProfesionales/assets/166707469/1237b255-5bbc-402b-baf4-ad4a0a35b068)
+![Untitled](https://github.com/CifoVioleta/losProfesionales/assets/166707469/4ec9349a-d6dd-420d-8683-b312dcda303b)
 
 ## Página de Inicio
 
