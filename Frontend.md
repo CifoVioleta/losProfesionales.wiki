@@ -142,9 +142,9 @@ journey
 │   │   │   ├── Nav/
 │   │   │   ├── Search/(Future)
 │   │   │   └── Register/  
-│   │   │      ├── SingIn/
-│   │   │      ├── LogIn/
-│   │   │      └── Recover/
+│   │   │       ├── SingIn/
+│   │   │       ├── LogIn/
+│   │   │       └── Recover/
 │   │   │
 │   │   ├── Main/
 │   │   │   └── ViuHome/
