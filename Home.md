@@ -1,10 +1,11 @@
 ## Mockup
 
-![Untitled](https://github.com/CifoVioleta/losProfesionales/assets/166707469/56c73c12-f841-4b0b-8de1-05b3f0b4e251)
+![Untitled](https://github.com/CifoVioleta/losProfesionales/assets/166707469/1237b255-5bbc-402b-baf4-ad4a0a35b068)
 
 ## Página de Inicio
 
 ### Encabezado:
+
 #### Como usuario:
 - **Logo y nombre del negocio:** Coloca el logo de tu negocio y su nombre de manera prominente en la parte superior de la página.
 - **Barra de navegación:** Incluye una barra de navegación clara y fácil de usar que permita a los usuarios acceder a las diferentes secciones de tu sitio web (Inicio, Servicios, Profesionales, Registrarse/Iniciar sesión, Contacto, etc.).
