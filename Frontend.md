@@ -138,6 +138,7 @@ journey
 │   │   
 │   ├── Components/
 │   │   ├── Header/
+│   │   │   ├── Logo/
 │   │   │   ├── Nav/
 │   │   │   ├── Search/(Future)
 │   │   │   └── Register/  
