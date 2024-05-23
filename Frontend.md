@@ -143,12 +143,12 @@ journey
 │   │   │   ├── index.js
 │   │   │   ├── ResponsiveAppBar.jsx
 │   │   │   └── AvatarRegister/
-|   │   │       ├── Register.jsx  
-│   │   │       ├── Login.jsx
-│   │   │       ├── ErrorMessage.jsx
-│   │   │       └── FieldValidator.jsx
-│   │   │       
-│   │   ├── Search/(Future)
+|   │   │   |   ├── Register.jsx  
+│   │   │   |   ├── Login.jsx
+│   │   │   |   ├── ErrorMessage.jsx
+│   │   │   |   └── FieldValidator.jsx
+│   │   │   |   
+│   │   |   └── Search/(Future)
 │   │   │
 │   │   ├── Main/
 │   │   │   └── ViuHome/
