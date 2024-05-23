@@ -132,11 +132,13 @@ journey
 ```mermaid
 
 ├── src/
+|   ├── index.js
+|   ├── App.js
 │   ├── assets/
 │   │   ├── Style/
 │   │   └── Image/ 
 │   │   
-│   ├── Components/
+│   ├── components/
 │   │   ├── Header/
 │   │   │   ├── index.js
 │   │   │   ├── ResponsiveAppBar.jsx
@@ -144,8 +146,8 @@ journey
 |   │   │       ├── Register.jsx  
 │   │   │       ├── Login.jsx
 │   │   │       ├── ErrorMessage.jsx
-│   │   │       ├── FieldValidator.jsx
-│   │   │       └── Auth.jsx
+│   │   │       └── FieldValidator.jsx
+│   │   │       
 │   │   ├── Search/(Future)
 │   │   │
 │   │   ├── Main/
@@ -159,18 +161,23 @@ journey
 │   │   │
 │   │   └── Footer/
 │   │   
-│   ├── Layouts/
+│   ├── layouts/
 │   │   ├── Header/
 │   │   ├── Main/
 │   │   └── Footer/
 │   │
-│   ├── Pages/
+│   ├── auth/
+│   │   └── AuthRegister.jsx
+│   │
+│   ├── pages/
 │   │   ├── Home/
-│   │   ├── Empleador/
-│   │   └── Profesional/
-│   │    
+│   │   │   └── HomePage.jsx
+│   │   ├── Employer/
+│   │   │   └── EmployerPage.jsx
+│   │   └── Professional/
+│   │       └── ProfessionalPage.jsx
 │   │       
-│   └── Middleware/
+│   └── middleware/
 │       ├── Auth/
 │       │   ├── UserRegistration/
 │       │   ├── UserLogin/
@@ -187,6 +194,7 @@ journey
 │           └── ProfileDetails/
 │        
 ├── public/
+|   └── index.html
 ├── tests/
 ├── README.md
 ├── package.json
