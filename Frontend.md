@@ -140,7 +140,6 @@ journey
 │   │   
 │   ├── components/
 │   │   ├── header/
-│   │   │   ├── index.js
 │   │   │   ├── ResponsiveAppBar.jsx
 │   │   │   └── avatarRegister/
 |   │   │   |   ├── Register.jsx  
