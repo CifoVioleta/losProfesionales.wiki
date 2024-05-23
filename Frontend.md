@@ -181,7 +181,8 @@ journey
 │       ├── Auth/
 │       │   ├── UserRegistration/
 │       │   ├── UserLogin/
-│       │   └── PasswordReset/
+│       │   ├── PasswordReset/
+│       │   └── AuthRegister.jsx
 │       │
 │       ├── Services/
 │       │   ├── ServiceCreation/
