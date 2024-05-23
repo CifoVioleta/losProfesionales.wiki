@@ -139,27 +139,27 @@ journey
 │   │   └── Image/ 
 │   │   
 │   ├── components/
-│   │   ├── Header/
+│   │   ├── header/
 │   │   │   ├── index.js
 │   │   │   ├── ResponsiveAppBar.jsx
-│   │   │   └── AvatarRegister/
+│   │   │   └── avatarRegister/
 |   │   │   |   ├── Register.jsx  
 │   │   │   |   ├── Login.jsx
 │   │   │   |   ├── ErrorMessage.jsx
 │   │   │   |   └── FieldValidator.jsx
 │   │   │   |   
-│   │   |   └── Search/(Future)
+│   │   |   └── search/(Future)
 │   │   │
-│   │   ├── Main/
-│   │   │   └── ViuHome/
+│   │   ├── main/
+│   │   │   └── viuHome/
 │   │   │   │   ├── Slider/
 │   │   │   │   └── Testimonies/
 │   │   │   │
 │   │   │   │
-│   │   │   ├── ViuEmploy/
-│   │   │   └── ViuProfesional/
+│   │   │   ├── viuEmploy/
+│   │   │   └── viuProfesional/
 │   │   │
-│   │   └── Footer/
+│   │   └── footer/
 │   │   
 │   ├── layouts/
 │   │   ├── Header/
@@ -175,19 +175,19 @@ journey
 │   │       └── ProfessionalPage.jsx
 │   │       
 │   └── middleware/
-│       ├── Auth/
+│       ├── auth/
 │       │   ├── UserRegistration/
 │       │   ├── UserLogin/
 │       │   ├── PasswordReset/
 │       │   └── AuthRegister.jsx
 │       │
-│       ├── Services/
+│       ├── services/
 │       │   ├── ServiceCreation/
 │       │   ├── ServiceList/
 │       │   ├── ServiceUpdate/
 │       │   └── ServiceDelete/
 │       │
-│       └── UserProfile/
+│       └── userProfile/
 │           ├── ProfileUpdate/
 │           └── ProfileDetails/
 │        
