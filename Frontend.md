@@ -166,9 +166,6 @@ journey
 │   │   ├── Main/
 │   │   └── Footer/
 │   │
-│   ├── auth/
-│   │   └── AuthRegister.jsx
-│   │
 │   ├── pages/
 │   │   ├── Home/
 │   │   │   └── HomePage.jsx
