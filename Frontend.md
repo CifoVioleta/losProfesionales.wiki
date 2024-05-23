@@ -138,13 +138,15 @@ journey
 │   │   
 │   ├── Components/
 │   │   ├── Header/
-│   │   │   ├── Logo/
-│   │   │   ├── Nav/
-│   │   │   ├── Search/(Future)
-│   │   │   └── Register/  
-│   │   │       ├── SingIn/
-│   │   │       ├── LogIn/
-│   │   │       └── Recover/
+│   │   │   ├── index.js
+│   │   │   ├── ResponsiveAppBar.jsx
+│   │   │   └── AvatarRegister/
+|   │   │       ├── Register.jsx  
+│   │   │       ├── Login.jsx
+│   │   │       ├── ErrorMessage.jsx
+│   │   │       ├── FieldValidator.jsx
+│   │   │       └── Auth.jsx
+│   │   ├── Search/(Future)
 │   │   │
 │   │   ├── Main/
 │   │   │   └── ViuHome/
