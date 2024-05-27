@@ -183,8 +183,6 @@ journey
 │           ├── ProfileUpdate/
 │           └── ProfileDetails/
 │        
-├── public/
-|   └── index.html
 ├── tests/
 ├── README.md
 ├── package.json
