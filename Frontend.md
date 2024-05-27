@@ -130,7 +130,8 @@ journey
 ```
 
 ```mermaid
-
+├── public/
+|   ├── index.html
 ├── src/
 |   ├── index.js
 |   ├── App.js
@@ -141,7 +142,7 @@ journey
 │   ├── components/
 │   │   ├── header/
 │   │   │   ├── ResponsiveAppBar.jsx
-│   │   │   └── avatarRegister/
+│   │   │   └── avatar/
 |   │   │   |   ├── Register.jsx  
 │   │   │   |   ├── Login.jsx
 │   │   │   |   ├── ErrorMessage.jsx
@@ -150,13 +151,8 @@ journey
 │   │   |   └── search/(Future)
 │   │   │
 │   │   ├── main/
-│   │   │   └── viuHome/
-│   │   │   │   ├── Slider/
-│   │   │   │   └── Testimonies/
-│   │   │   │
-│   │   │   │
-│   │   │   ├── viuEmploy/
-│   │   │   └── viuProfesional/
+│   │   │   ├── Slider.jsx
+│   │   │   └── Testimonies.jsx
 │   │   │
 │   │   └── footer/
 │   │   
@@ -166,19 +162,16 @@ journey
 │   │   └── Footer/
 │   │
 │   ├── pages/
-│   │   ├── Home/
-│   │   │   └── HomePage.jsx
-│   │   ├── Employer/
-│   │   │   └── EmployerPage.jsx
-│   │   └── Professional/
-│   │       └── ProfessionalPage.jsx
+│   │   ├── HomePage.jsx
+│   │   ├── EmployerPage.jsx
+│   │   └── ProfessionalPage.jsx
 │   │       
 │   └── middleware/
 │       ├── auth/
 │       │   ├── UserRegistration/
 │       │   ├── UserLogin/
 │       │   ├── PasswordReset/
-│       │   └── AuthRegister.jsx
+│       │   └── AuthRegister/
 │       │
 │       ├── services/
 │       │   ├── ServiceCreation/
