@@ -131,6 +131,63 @@ journey
 
 ```mermaid
 ├── public/
+|   
+├── src/
+|   ├── main.jsx
+|   ├── App.jsx
+│   ├── assets/
+│   │   ├── Style/
+│   │   └── Image/ 
+│   │   
+│   ├── components/
+│   │   ├── header/
+│   │   │   ├── ResponsiveAppBar.jsx
+│   │   │   └── avatar/
+|   │   │   |   ├── Register.jsx  
+│   │   │   |   ├── Login.jsx
+│   │   │   |   ├── ErrorMessage.jsx
+│   │   │   |   └── FieldValidator.jsx
+│   │   │   |   
+│   │   |   └── search/(Future)
+│   │   │
+│   │   ├── main/
+│   │   │   ├── slider
+|   │   │   |   └── Slider.jsx 
+│   │   │   ├──  carrouselAvatar
+|   |   |   |   ├── AvatarCarrousel.jsx
+│   │   │   |   └── AvatarCard.jsx 
+│   │   │   ├── ButtonsSections.jsx
+│   │   |   └── EngagementSection.jsx
+│
+├── index.html  
+├── .eslintrc.cjs
+├── .gitignore
+├── tests/
+├── package-lock.json      
+├── package.json
+├── README.md
+└── vite.config.js
+```
+Componentes CRUD
+
+    Auth:
+        UserRegistration: Componente para registrar nuevos usuarios.
+        UserLogin: Componente para iniciar sesión de usuarios.
+        PasswordReset: Componente para restablecer la contraseña de usuarios.
+
+    Services:
+        ServiceCreation: Componente para crear nuevos servicios.
+        ServiceList: Componente para listar todos los servicios disponibles.
+        ServiceUpdate: Componente para actualizar información de servicios.
+        ServiceDelete: Componente para eliminar servicios.
+
+    User Profile:
+        ProfileUpdate: Componente para que los usuarios actualicen su información de perfil.
+        ProfileDetails: Componente para mostrar los detalles del perfil de usuario.
+
+future tree
+```mermaid
+├── public/
 |   ├── index.html
 ├── src/
 |   ├── index.js
@@ -187,20 +244,3 @@ journey
 ├── README.md
 ├── package.json
 └── ...
-```
-Componentes CRUD
-
-    Auth:
-        UserRegistration: Componente para registrar nuevos usuarios.
-        UserLogin: Componente para iniciar sesión de usuarios.
-        PasswordReset: Componente para restablecer la contraseña de usuarios.
-
-    Services:
-        ServiceCreation: Componente para crear nuevos servicios.
-        ServiceList: Componente para listar todos los servicios disponibles.
-        ServiceUpdate: Componente para actualizar información de servicios.
-        ServiceDelete: Componente para eliminar servicios.
-
-    User Profile:
-        ProfileUpdate: Componente para que los usuarios actualicen su información de perfil.
-        ProfileDetails: Componente para mostrar los detalles del perfil de usuario.
