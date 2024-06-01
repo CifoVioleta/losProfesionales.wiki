@@ -157,12 +157,13 @@ journey
 |   |   |   |   ├── AvatarCarrousel.jsx
 │   │   │   |   └── AvatarCard.jsx 
 │   │   │   ├── ButtonsSections.jsx
-│   │   |   └── EngagementSection.jsx
+│   │   │   ├── EngagementSection.jsx
+│   │   |   └── ControlledAccordions.jsx
 │   │   │
 │   │   └── footer/
 │   └── middleware/
 │       └── auth/
-│           └── UserRegistration/
+│           └── DialogContext.js
 │
 ├── index.html  
 ├── .eslintrc.cjs
