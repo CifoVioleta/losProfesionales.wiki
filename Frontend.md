@@ -158,6 +158,11 @@ journey
 │   │   │   |   └── AvatarCard.jsx 
 │   │   │   ├── ButtonsSections.jsx
 │   │   |   └── EngagementSection.jsx
+│   │   │
+│   │   └── footer/
+│   └── middleware/
+│       └── auth/
+│           └── UserRegistration/
 │
 ├── index.html  
 ├── .eslintrc.cjs
