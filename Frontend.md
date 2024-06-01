@@ -161,6 +161,8 @@ journey
 │   │   |   └── ControlledAccordions.jsx
 │   │   │
 │   │   └── footer/
+│   │       └── Footer.jsx
+│   │   
 │   └── middleware/
 │       └── auth/
 │           └── DialogContext.js
