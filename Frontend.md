@@ -162,6 +162,12 @@ journey
 │   │   │
 │   │   └── footer/
 │   │       └── Footer.jsx
+│   │
+│   ├── pages/
+│   │   ├── HomePage.jsx
+│   │   ├── EmployerPage.jsx
+│   │   └── ProfessionalPage.jsx
+│   │
 │   │   
 │   └── middleware/
 │       └── auth/
