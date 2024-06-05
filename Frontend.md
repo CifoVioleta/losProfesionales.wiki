@@ -160,8 +160,16 @@ journey
 │   │   │   ├── EngagementSection.jsx
 │   │   |   └── ControlledAccordions.jsx
 │   │   │
-│   │   └── footer/
-│   │       └── Footer.jsx
+│   │   ├── footer/
+│   │   │   └── Footer.jsx
+│   │   │   
+│   │   ├── empleador/
+│   │   │   ├── EditProfile.jsx
+│   │   │   └── ...
+│   │   │   
+│   │   └── profesional/
+│   │       ├── EditProfile.jsx
+│   │       └── ...
 │   │
 │   ├── pages/
 │   │   ├── HomePage.jsx
