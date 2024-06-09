@@ -162,13 +162,19 @@ journey
 │   │   │
 │   │   ├── footer/
 │   │   │   └── Footer.jsx
+│   │   │
+│   │   ├── navtabhome/
+│   │   │   ├── AuthNavTabs.js
+│   │   │   ├── BreadcrumbsComponent.js
+│   │   │   ├── NavTabs.jsx
+│   │   │   └── RouterBreadcrumbs.jsx
 │   │   │   
 │   │   ├── empleador/
-│   │   │   ├── EditProfile.jsx
+│   │   │   ├── EditProfile.jsx(no esta hecha)
 │   │   │   └── ...
 │   │   │   
 │   │   └── profesional/
-│   │       ├── EditProfile.jsx
+│   │       ├── EditProfile.jsx(no esta hecha)
 │   │       └── ...
 │   │
 │   ├── pages/
