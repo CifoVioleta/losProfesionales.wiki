@@ -152,41 +152,36 @@ journey
 │   │   |   └── search/(Future)
 │   │   │
 │   │   ├── main/
+│   │   │   ├── carrouselAvatar
+|   |   |   |   ├── AvatarCarrousel.jsx
+│   │   │   |   └── AvatarCard.jsx
+│   │   │   |
+│   │   │   ├── mainUser
+|   │   │   |   └── EditProfile.jsx 
+│   │   │   |
+│   │   │   ├── navtabhome/
+│   │   │   │   ├── AuthNavTabs.js
+│   │   │   │   ├── BreadcrumbsComponent.js
+│   │   │   │   ├── NavTabs.jsx
+│   │   │   │   └── RouterBreadcrumbs.jsx
+│   │   │   |
 │   │   │   ├── slider
 |   │   │   |   └── Slider.jsx 
-│   │   │   ├──  carrouselAvatar
-|   |   |   |   ├── AvatarCarrousel.jsx
-│   │   │   |   └── AvatarCard.jsx 
+│   │   │   |
 │   │   │   ├── ButtonsSections.jsx
 │   │   │   ├── EngagementSection.jsx
 │   │   |   └── ControlledAccordions.jsx
 │   │   │
-│   │   ├── footer/
-│   │   │   └── Footer.jsx
-│   │   │
-│   │   ├── navtabhome/
-│   │   │   ├── AuthNavTabs.js
-│   │   │   ├── BreadcrumbsComponent.js
-│   │   │   ├── NavTabs.jsx
-│   │   │   └── RouterBreadcrumbs.jsx
-│   │   │   
-│   │   ├── empleador/
-│   │   │   ├── EditProfile.jsx(no esta hecha)
-│   │   │   └── ...
-│   │   │   
-│   │   └── profesional/
-│   │       ├── EditProfile.jsx(no esta hecha)
-│   │       └── ...
-│   │
-│   ├── pages/
-│   │   ├── HomePage.jsx
-│   │   └── UserPage.jsx
-│   │
+│   │   └── footer/
+│   │       └── Footer.jsx
 │   │   
-│   └── middleware/
-│       └── auth/
-│           └── DialogContext.js
-│
+│   ├── middleware/
+│   |   └── DialogContext.js
+│   │
+│   └── pages/
+│       ├── HomePage.jsx
+│       └── UserPage.jsx
+│   
 ├── index.html  
 ├── .eslintrc.cjs
 ├── .gitignore
