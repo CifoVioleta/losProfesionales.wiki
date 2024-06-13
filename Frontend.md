@@ -180,8 +180,7 @@ journey
 │   │
 │   ├── pages/
 │   │   ├── HomePage.jsx
-│   │   ├── EmployerPage.jsx
-│   │   └── ProfessionalPage.jsx
+│   │   └── UserPage.jsx
 │   │
 │   │   
 │   └── middleware/
