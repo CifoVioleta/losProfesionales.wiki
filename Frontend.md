@@ -157,7 +157,19 @@ journey
 │   │   │   |   └── AvatarCard.jsx
 │   │   │   |
 │   │   │   ├── mainUser
-|   │   │   |   └── EditProfile.jsx 
+│   │   │   │   ├── editProfile
+|   │   │   │   │   └── EditProfile.jsx
+│   │   │   │   ├── projects
+|   │   │   │   │   └── Projects.jsx
+│   │   │   │   ├── record
+|   │   │   │   │   └── RecordUser.jsx
+│   │   │   │   ├── request
+|   │   │   │   │   ├── RequestItems.jsx
+|   │   │   │   │   ├── RequestList.jsx
+|   │   │   │   │   └── RequestUserView.jsx
+│   │   │   │   └── services
+|   │   │   │   │   ├── ServicesEmploye.jsx
+|   │   │   │   │   └── ServicesProfessional.jsx
 │   │   │   |
 │   │   │   ├── navtabhome/
 │   │   │   │   ├── AuthNavTabs.js
