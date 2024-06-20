@@ -2,7 +2,7 @@
 
 ## Font End
 
-local host: http://localhost:5173/
+Para maquetar estamos utilizando material
 
 ### Base de datos
 
@@ -187,8 +187,12 @@ journey
 │   │   └── footer/
 │   │       └── Footer.jsx
 │   │   
+│   ├── config/
+│   |   └── axiosConfig.js
 │   ├── middleware/
-│   |   └── DialogContext.js
+│   |   ├── DialogContext.jsx
+│   |   ├── UserContext.jsx
+│   |   └── UserReducer.jsx
 │   │
 │   └── pages/
 │       ├── HomePage.jsx
